@@ -1,4 +1,7 @@
-### class Text
-`
-hello
-`
+<h1>Documentation - V 1.0.0</h1>
+<h3>class Text</h3>
+.........
+<h3>class TextArray</h3>
+.........
+<h3>class COLORS</h3>
+.........
